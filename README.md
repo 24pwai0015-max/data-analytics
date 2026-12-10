@@ -14,7 +14,7 @@
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-3.9+-11557C)](https://matplotlib.org/)
 [![Seaborn](https://img.shields.io/badge/Seaborn-0.13+-444876)](https://seaborn.pydata.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
-&nbsp;&nbsp;`Phase 1 · Foundation`
+&nbsp;&nbsp;`Phase 1 · Foundation · Week 7 Day 3 Next`
 
 </div>
 
@@ -46,6 +46,8 @@ The long-term goal is to design autonomous agent pipelines (LangChain / CrewAI) 
 | **4** | Agent automation (LangChain / CrewAI) | ○ planned |
 | **5** | Freelance & production pipelines | ○ planned |
 
+> **Current Position:** Phase 1 · Week 7 (Time Series) — Day 2 covered, **Week 7 Day 3 (DateTime Operations) next**. Full log & open items in [`PROGRESS.md`](PROGRESS.md).
+
 ---
 
 ## Skills
@@ -57,6 +59,7 @@ Only listing what I have actually used in this repository.
 | pandas — Series, DataFrame, `loc`/`iloc` | NumPy — arrays, broadcasting, aggregation | Matplotlib — line, bar, pie, subplots | Jupyter Notebook |
 | pandas — `fillna`, `dropna`, string ops | pandas — `groupby`, `agg`, `crosstab` | Seaborn — countplot, boxplot, heatmap | Git & GitHub |
 | pandas — `merge`, `concat`, `pivot_table` | pandas — `value_counts`, filtering | Multi-panel dashboards (9-chart stories) | VS Code + venv |
+| pandas — `to_datetime`, `resample`, `rolling` | pandas — rolling aggregations & volatility | — | PowerShell (`run.ps1`) |
 
 ---
 
@@ -140,7 +143,10 @@ data-analytics/
 │   ├── w4_01_merge_concat_01.py
 │   ├── w4_01_merge_concat_02.py
 │   ├── w4_02_wine_quality_dataset.py
-│   └── w4_05_revision.py
+│   ├── w4_05_revision.py
+│   └── week-7/
+│       ├── day-01/  (datetime, indexing, resampling)
+│       └── day-02/  (rolling windows, notes, reference, quiz)
 ├── Matplotlib-Seaborn/
 │   ├── week-5/
 │   │   ├── day-1/  (matplotlib basics, pie chart, notes)
@@ -156,6 +162,7 @@ data-analytics/
 ├── data-mining-labs/
 │   └── README.md
 ├── .gitignore
+├── PROGRESS.md                      ← learning progress & open items
 ├── requirements.txt
 ├── run.ps1
 └── README.md                        ← you are here
@@ -195,9 +202,9 @@ python pandas/titanic_eda.py
 
 ## Current Focus & Next Steps
 
-- **Now:** finishing a full EDA on a fresh Kaggle dataset (clean → transform → visualise).
-- **Next:** time-series analysis (ARIMA / Prophet) and a new animated chart SVG.
-- **After that:** Phase 2 — Python automation scripts and REST API projects.
+- **Now:** Phase 1 · Week 7 — Time Series in Pandas (Day 1 DateTime & resampling and Day 2 rolling windows covered; open verification items tracked in [`PROGRESS.md`](PROGRESS.md)).
+- **Next:** Week 7 Day 3 — DateTime operations (`Timedelta`, `shift()`, `diff()`, `pct_change()`, lag features, growth rate analysis).
+- **After that:** Complete Phase 1 (Week 7 visualization & trend mini-project, Week 8 final project), then Phase 2 — Python automation scripts and REST API projects.
 
 ---
 
